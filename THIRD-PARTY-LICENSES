@@ -4148,7 +4148,7 @@ Used by:
   * unicode-segmentation 1.13.3 (https://github.com/unicode-rs/unicode-segmentation)
   * unicode-truncate 2.0.1 (https://github.com/Aetf/unicode-truncate)
   * unicode-vo 0.1.0 (https://github.com/RazrFalcon/unicode-vo)
-  * unicode-width 0.2.2 (https://github.com/unicode-rs/unicode-width)
+  * unicode-width 0.2.3 (https://github.com/unicode-rs/unicode-width)
 
                               Apache License
                         Version 2.0, January 2004
