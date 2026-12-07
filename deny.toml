@@ -6,6 +6,8 @@ all-features = true
 
 [advisories]
 version = 2
+# Preserve transitive advisory coverage across cargo-deny default changes.
+unmaintained = "all"
 # Unmaintained-crate warnings we have looked at and accept for now. Revisit when the parent
 # crate moves on; each entry names its reason and a date to look again.
 ignore = [
