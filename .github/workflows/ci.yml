@@ -67,7 +67,7 @@ jobs:
 
       - name: Install rumdl
         # rvben/rumdl@v0
-        uses: rvben/rumdl@34f714c2914c35f30808824570a2666a6a6a88f9
+        uses: rvben/rumdl@237760b9734bb27a55594226f9a5aa91eeb33d90
         with:
           install-only: true
           version: "0.2.78"
